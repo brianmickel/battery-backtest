@@ -13,7 +13,7 @@ RUN npm ci
 COPY web/ ./
 RUN npm run build
 
-FROM alpine:3.24
+FROM alpine:3.25
 RUN apk --no-cache add ca-certificates tzdata wget && \
     addgroup -g 1000 appuser && \
     adduser -D -u 1000 -G appuser appuser
